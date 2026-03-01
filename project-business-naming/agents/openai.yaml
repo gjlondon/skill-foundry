@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project & Business Naming"
+  short_description: "Generate and validate strong project/business names."
+  default_prompt: "Create excellent project or business names with strategy diversity, transparent scoring, and practical validation."
